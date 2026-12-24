@@ -1,0 +1,15 @@
+group,element,Z,period,ea_ev,split,note
+1,K,19,4,0.5015,audit,Classical shallow basin
+1,Rb,37,5,0.4859,audit,Classical shallow basin
+1,Cs,55,6,0.4716,audit,Classical minimum
+1,Fr,87,7,0.491,audit,Mild +4.1% relativistic rebound
+1,E119,119,8,0.6750,audit,Super-quadratic +37.5% surge
+11,Cu,29,4,1.2358,audit,Classical baseline
+11,Ag,47,5,1.3045,audit,Mild +5.6% shift
+11,Au,79,6,2.3086,audit,Super-quadratic +77.0% surge
+11,Rg,111,7,1.91,audit,6d5/2-7s orbital inversion
+17,Br,35,4,3.3636,train,Deep-valence halogen
+17,I,53,5,3.0590,train,Deep-valence halogen
+17,At,85,6,2.4158,train,Leimbach et al. 2020
+17,Ts,117,7,1.719,oos_p7,Borschevsky et al. 2015
+18,Og,118,7,0.076,oos_p7,Positive EA sign flip (Kaygorodov et al. 2021)

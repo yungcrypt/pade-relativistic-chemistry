@@ -1,0 +1,107 @@
+{
+  "run_id": "05_atomic_sabatier_repro_20261223T193025Z",
+  "law1_hydrides": {
+    "train_n": 16,
+    "oos_n": 4,
+    "beta": 0.563,
+    "x0": 1.396,
+    "Z0": 191.3,
+    "p": 1.538,
+    "classical": {
+      "train_rms_pct": 4.05,
+      "bic": -88.73,
+      "oos_rms_pct": 13.05
+    },
+    "f_shell": {
+      "train_rms_pct": 2.43,
+      "bic": -102.36,
+      "oos_rms_pct": 2.03
+    },
+    "running_za": {
+      "train_rms_pct": 1.64,
+      "bic": -112.1,
+      "delta_bic_vs_classical": 23.37,
+      "oos_rms_pct": 2.91
+    },
+    "p7_predictions_angstrom": {
+      "FrH": 2.418,
+      "RaH": 2.148,
+      "RgH": 1.485,
+      "CnH": 1.642
+    }
+  },
+  "law2_inert_pair": {
+    "train_n": 9,
+    "oos_n": 3,
+    "beta": 0.829,
+    "x0": 0.963,
+    "Z0": 132.0,
+    "classical": {
+      "train_rms_pct": 3.71,
+      "bic": -50.5,
+      "oos_rms_pct": 15.08
+    },
+    "f_shell": {
+      "train_rms_pct": 1.52,
+      "bic": -64.37,
+      "oos_rms_pct": 4.95
+    },
+    "locked_za2": {
+      "train_rms_pct": 1.63,
+      "bic": -63.12,
+      "delta_bic_vs_classical": 12.61,
+      "oos_rms_pct": 3.44
+    },
+    "p7_predictions_ev": {
+      "Nh": 54.2,
+      "Fl": 82.5,
+      "Mc": 115.2
+    }
+  },
+  "law3_polarizability": {
+    "train_n": 15,
+    "oos_n": 5,
+    "beta": 0.799,
+    "x0": 0.754,
+    "Z0": 103.3,
+    "classical": {
+      "train_rms_pct": 19.07,
+      "bic": -33.46,
+      "oos_rms_pct": 61.55
+    },
+    "signed_za2": {
+      "train_rms_pct": 9.73,
+      "bic": -50.95,
+      "delta_bic_vs_classical": 17.49,
+      "oos_rms_pct": 10.33
+    },
+    "p7_predictions_au": {
+      "Rg": 35.3,
+      "Cn": 30.6,
+      "Fl": 35.8,
+      "Ts": 69.7,
+      "Og": 57.3
+    }
+  },
+  "sabatier_fcc111": {
+    "N": 9,
+    "classical": {
+      "rms_ev": 0.4101,
+      "bic": -11.65
+    },
+    "relativistic_za2": {
+      "rms_ev": 0.2045,
+      "bic": -21.98,
+      "delta_bic_vs_classical": 10.33,
+      "b_ev": 0.006,
+      "m": 0.406,
+      "A_rel_ev": 2.963,
+      "au_residual_ev": -0.039
+    },
+    "linear_n": {
+      "rms_ev": 0.1704,
+      "bic": -25.27,
+      "delta_bic_vs_classical": 13.61
+    }
+  }
+}

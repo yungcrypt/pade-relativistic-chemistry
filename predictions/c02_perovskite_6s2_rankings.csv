@@ -1,0 +1,15 @@
+formula,active_ion,Z_eff,shell,R_rel_m2,rel_boost_pct,Pb2_inert_pair_match_pct,oxidation_resistant,bandgap_eV,toxicity,solar_score,notes
+CsPbI3 (Reference),Pb2+,82,6s2,1.3761,37.6,100.0,True,1.73,TOXIC_PB,0.0,"Benchmark: defect-tolerant, air-stable 6s2"
+CsSnI3,Sn2+,50,5s2,1.1398,14.0,37.2,False,1.3,SAFE,0.234,Fails in air: rapid Sn2+ -> Sn4+ oxidation
+CsGeI3,Ge2+,32,4s2,1.0573,5.7,15.2,False,1.6,SAFE,0.125,Fails in air: rapid Ge2+ -> Ge4+ oxidation
+Cs3Sb2I9,Sb3+,51,5s2,1.1455,14.5,38.7,False,2.05,LOW_TOX,0.0,"Moderate stability, indirect/0D traps"
+Cs2Sn0.5Te0.5I6,Sn2+/Te4+,51,5s2,1.1455,14.5,38.7,False,1.45,SAFE,0.332,"Partial Te4+ stabilization, moderate oxidation"
+Cs2AgBiBr6,Bi3+,83,6s2,1.3853,38.5,97.5,True,2.19,SAFE,0.623,Air-stable 6s2 double perovskite (indirect Eg)
+Cs2AgBiI6 (NC/alloy),Bi3+,83,6s2,1.3853,38.5,97.5,True,1.75,SAFE,0.865,Ideal bandgap + full 6s2 stabilization
+AgBiI4 / Ag2BiI5 (Rudorffite),Bi3+,83,6s2,1.3853,38.5,97.5,True,1.8,SAFE,0.838,"High stability, strong 6s2 lone-pair VBM"
+Cs2Ag(In0.5Bi0.5)Br6,Bi3+,83,6s2,1.3853,38.5,97.5,True,2.0,SAFE,0.728,Direct-gap tuned Bi3+ double perovskite
+Cs2NaBiI6,Bi3+,83,6s2,1.3853,38.5,97.5,True,1.66,SAFE,0.915,"Air-stable 6s2, direct-like transition"
+Cs3Bi2I9,Bi3+,83,6s2,1.3853,38.5,97.5,True,2.1,SAFE,0.673,"Ultra-stable 6s2, 0D dimer confinement"
+Cu2AgBiI6,Bi3+,83,6s2,1.3853,38.5,97.5,True,2.02,SAFE,0.717,Direct-gap p-type Bi3+ halide absorber
+Cs2(Sn0.5Bi0.5)AgI6,Sn2+/Bi3+,66.5,5s2/6s2,1.2473,24.7,65.8,False,1.55,SAFE,0.658,Hybrid 5s2/6s2 bridge
+CsTlI3 (Control),Tl+,81,6s2,1.367,36.7,97.6,True,1.6,EXTREME_TOX,0.0,Electronic Pb twin but hyper-toxic

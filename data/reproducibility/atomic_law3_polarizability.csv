@@ -1,0 +1,21 @@
+group,element,Z,period,alpha_d_au,s_g,split,source
+G11,Cu,29,4,46.50,1,train,Schwerdtfeger & Nagle 2019 / NIST
+G11,Ag,47,5,55.00,1,train,Schwerdtfeger & Nagle 2019 / NIST
+G11,Au,79,6,36.00,1,train,Schwerdtfeger & Nagle 2019 / NIST
+G11,Rg,111,7,32.00,1,oos_p7,DIRAC-CCSD(T)
+G12,Zn,30,4,38.67,1,train,Schwerdtfeger & Nagle 2019 / NIST
+G12,Cd,48,5,46.00,1,train,Schwerdtfeger & Nagle 2019 / NIST
+G12,Hg,80,6,33.91,1,train,Schwerdtfeger & Nagle 2019 / NIST
+G12,Cn,112,7,27.60,1,oos_p7,DIRAC-CCSD(T)
+G14,Ge,32,4,39.43,1,train,Schwerdtfeger & Nagle 2019 / NIST
+G14,Sn,50,5,53.00,1,train,Schwerdtfeger & Nagle 2019 / NIST
+G14,Pb,82,6,47.00,1,train,Schwerdtfeger & Nagle 2019 / NIST
+G14,Fl,114,7,30.60,1,oos_p7,DIRAC-CCSD(T)
+G17,Br,35,4,21.00,-1,train,Schwerdtfeger & Nagle 2019 / NIST
+G17,I,53,5,32.90,-1,train,Schwerdtfeger & Nagle 2019 / NIST
+G17,At,85,6,42.00,-1,train,Schwerdtfeger & Nagle 2019 / NIST
+G17,Ts,117,7,76.30,-1,oos_p7,DIRAC-CCSD(T)
+G18,Kr,36,4,16.78,-1,train,Schwerdtfeger & Nagle 2019 / NIST
+G18,Xe,54,5,27.32,-1,train,Schwerdtfeger & Nagle 2019 / NIST
+G18,Rn,86,6,35.00,-1,train,Schwerdtfeger & Nagle 2019 / NIST
+G18,Og,118,7,58.00,-1,oos_p7,DIRAC-CCSD(T)

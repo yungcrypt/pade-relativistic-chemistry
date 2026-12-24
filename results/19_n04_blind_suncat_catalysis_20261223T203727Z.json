@@ -1,0 +1,166 @@
+{
+  "run_id": "19_n04_blind_suncat_catalysis_20261223T203727Z",
+  "source": "SUNCAT-Center/catmap tutorials/3-refining_microkinetic_model/energies.txt (RPBE DFT)",
+  "facets": {
+    "111": {
+      "facet": "111",
+      "N": 8,
+      "metals": [
+        "Ni",
+        "Cu",
+        "Ru",
+        "Rh",
+        "Pd",
+        "Ag",
+        "Pt",
+        "Au"
+      ],
+      "blind_transfer_frozen_Exp12": {
+        "classical_sabatier_rms_ev": 0.2724,
+        "two_channel_v61_rms_ev": 0.2105,
+        "rms_improvement_pct": 22.7
+      },
+      "independent_refit": {
+        "A_classical": {
+          "rms_ev": 0.2719,
+          "bic": -16.68,
+          "coeffs": [
+            0.9534,
+            0.4771
+          ]
+        },
+        "B_linear_n": {
+          "rms_ev": 0.178,
+          "bic": -21.38,
+          "coeffs": [
+            0.6299,
+            0.4357,
+            0.2935
+          ]
+        },
+        "C_za2_only": {
+          "rms_ev": 0.1865,
+          "bic": -20.63,
+          "coeffs": [
+            0.6105,
+            0.3944,
+            1.9128
+          ]
+        },
+        "D_two_channel": {
+          "rms_ev": 0.1751,
+          "bic": -19.56,
+          "dBIC_vs_A": 2.88,
+          "b": 0.5617,
+          "m": 0.4237,
+          "c_node": 0.1865,
+          "A_rel": 1.4402
+        }
+      },
+      "pairs_4d_to_5d": [
+        {
+          "pair": "Pd->Pt",
+          "d_e_co_ev": 0.15,
+          "d_e_oh_proxy_ev": 0.035,
+          "decouple_obs_ev": -0.025,
+          "decouple_pred_v61_ev": 0.422,
+          "err_ev": -0.447
+        },
+        {
+          "pair": "Ag->Au",
+          "d_e_co_ev": 0.05,
+          "d_e_oh_proxy_ev": 0.28,
+          "decouple_obs_ev": 0.26,
+          "decouple_pred_v61_ev": 0.429,
+          "err_ev": -0.169
+        }
+      ]
+    },
+    "211": {
+      "facet": "211",
+      "N": 12,
+      "metals": [
+        "Fe",
+        "Co",
+        "Ni",
+        "Cu",
+        "Ru",
+        "Rh",
+        "Pd",
+        "Ag",
+        "Re",
+        "Ir",
+        "Pt",
+        "Au"
+      ],
+      "blind_transfer_frozen_Exp12": {
+        "classical_sabatier_rms_ev": 0.4101,
+        "two_channel_v61_rms_ev": 0.4244,
+        "rms_improvement_pct": -3.5
+      },
+      "independent_refit": {
+        "A_classical": {
+          "rms_ev": 0.397,
+          "bic": -17.2,
+          "coeffs": [
+            1.0386,
+            0.6039
+          ]
+        },
+        "B_linear_n": {
+          "rms_ev": 0.3487,
+          "bic": -17.83,
+          "coeffs": [
+            0.8682,
+            0.656,
+            0.2367
+          ]
+        },
+        "C_za2_only": {
+          "rms_ev": 0.3619,
+          "bic": -16.94,
+          "coeffs": [
+            0.866,
+            0.6399,
+            1.3976
+          ]
+        },
+        "D_two_channel": {
+          "rms_ev": 0.3277,
+          "bic": -16.84,
+          "dBIC_vs_A": -0.36,
+          "b": 0.7673,
+          "m": 0.6464,
+          "c_node": 0.4527,
+          "A_rel": 0.1506
+        }
+      },
+      "pairs_4d_to_5d": [
+        {
+          "pair": "Rh->Ir",
+          "d_e_co_ev": -0.4,
+          "d_e_oh_proxy_ev": -0.16,
+          "decouple_obs_ev": 0.001,
+          "decouple_pred_v61_ev": 0.415,
+          "err_ev": -0.415
+        },
+        {
+          "pair": "Pd->Pt",
+          "d_e_co_ev": -0.11,
+          "d_e_oh_proxy_ev": -0.13,
+          "decouple_obs_ev": -0.086,
+          "decouple_pred_v61_ev": 0.422,
+          "err_ev": -0.508
+        },
+        {
+          "pair": "Ag->Au",
+          "d_e_co_ev": -0.3,
+          "d_e_oh_proxy_ev": 0.25,
+          "decouple_obs_ev": 0.371,
+          "decouple_pred_v61_ev": 0.429,
+          "err_ev": -0.058
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+group,molecule,Z,period,r_e_angstrom,has_4f,has_5f,split,source
+G1,LiH,3,2,1.5957,0,0,train,NIST/CRC
+G1,NaH,11,3,1.8874,0,0,train,NIST/CRC
+G1,KH,19,4,2.2425,0,0,train,NIST/CRC
+G1,RbH,37,5,2.3668,0,0,train,NIST/CRC
+G1,CsH,55,6,2.4938,0,0,train,NIST/CRC
+G1,FrH,87,7,2.4800,1,0,oos_p7,Relativistic CCSD(T)
+G2,BeH,4,2,1.3424,0,0,train,NIST/CRC
+G2,MgH,12,3,1.7297,0,0,train,NIST/CRC
+G2,CaH,20,4,2.0024,0,0,train,NIST/CRC
+G2,SrH,38,5,2.1461,0,0,train,NIST/CRC
+G2,BaH,56,6,2.2318,0,0,train,NIST/CRC
+G2,RaH,88,7,2.2560,1,0,oos_p7,Relativistic CCSD(T)
+G11,CuH,29,4,1.4626,0,0,train,NIST/CRC
+G11,AgH,47,5,1.6179,0,0,train,NIST/CRC
+G11,AuH,79,6,1.5239,1,0,train,NIST/CRC
+G11,RgH,111,7,1.5030,1,1,oos_p7,Relativistic CCSD(T)
+G12,ZnH,30,4,1.5949,0,0,train,NIST/CRC
+G12,CdH,48,5,1.7617,0,0,train,NIST/CRC
+G12,HgH,80,6,1.7404,1,0,train,NIST/CRC
+G12,CnH,112,7,1.6650,1,1,oos_p7,Relativistic CCSD(T)

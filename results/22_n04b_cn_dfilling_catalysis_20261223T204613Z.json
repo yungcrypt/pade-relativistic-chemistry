@@ -1,0 +1,126 @@
+{
+  "run_id": "22_n04b_cn_dfilling_catalysis_20261223T204613Z",
+  "N_surfaces": 20,
+  "models": {
+    "M0_classical": {
+      "k": 2,
+      "rms_all20_ev": 0.3553,
+      "rms_111_ev": 0.2786,
+      "rms_211_ev": 0.3983,
+      "bic": -35.4,
+      "coeffs": [
+        0.9967,
+        0.5616
+      ],
+      "dBIC_vs_classical": 0.0,
+      "dBIC_vs_flat2ch": -2.32
+    },
+    "M1_two_channel_flat": {
+      "k": 4,
+      "rms_all20_ev": 0.2886,
+      "rms_111_ev": 0.2052,
+      "rms_211_ev": 0.3328,
+      "bic": -37.72,
+      "coeffs": [
+        0.6821,
+        0.5766,
+        0.3651,
+        0.489
+      ],
+      "dBIC_vs_classical": 2.32,
+      "dBIC_vs_flat2ch": 0.0
+    },
+    "M2_plus_CN_only": {
+      "k": 5,
+      "rms_all20_ev": 0.2883,
+      "rms_111_ev": 0.202,
+      "rms_211_ev": 0.3337,
+      "bic": -34.77,
+      "coeffs": [
+        0.6733,
+        0.5681,
+        0.3606,
+        0.6085,
+        -0.7312
+      ],
+      "dBIC_vs_classical": -0.63,
+      "dBIC_vs_flat2ch": -2.95
+    },
+    "M3_plus_CN_x_dholes": {
+      "k": 5,
+      "rms_all20_ev": 0.1979,
+      "rms_111_ev": 0.2109,
+      "rms_211_ev": 0.1888,
+      "bic": -49.81,
+      "coeffs": [
+        0.4406,
+        0.3425,
+        0.3093,
+        1.7391,
+        -46.8015
+      ],
+      "dBIC_vs_classical": 14.41,
+      "dBIC_vs_flat2ch": 12.09
+    },
+    "M4_plus_facet_shift_and_CN_dholes": {
+      "k": 6,
+      "rms_all20_ev": 0.1854,
+      "rms_111_ev": 0.2011,
+      "rms_211_ev": 0.1741,
+      "bic": -49.44,
+      "coeffs": [
+        0.3524,
+        0.359,
+        0.3433,
+        0.7313,
+        1.7436,
+        -51.7015
+      ],
+      "dBIC_vs_classical": 14.04,
+      "dBIC_vs_flat2ch": 11.72
+    }
+  },
+  "M3_gamma_step": 26.911,
+  "blind_facet_predictions": [
+    {
+      "pair": "Ru->Os",
+      "group": "G8",
+      "d_holes": 0.3,
+      "pred_decouple_ev": {
+        "111": 0.356,
+        "100": 0.037,
+        "211": -0.282
+      }
+    },
+    {
+      "pair": "Rh->Ir",
+      "group": "G9",
+      "d_holes": 0.2,
+      "pred_decouple_ev": {
+        "111": 0.362,
+        "100": 0.145,
+        "211": -0.071
+      }
+    },
+    {
+      "pair": "Pd->Pt",
+      "group": "G10",
+      "d_holes": 0.1,
+      "pred_decouple_ev": {
+        "111": 0.367,
+        "100": 0.258,
+        "211": 0.148
+      }
+    },
+    {
+      "pair": "Ag->Au",
+      "group": "G11",
+      "d_holes": 0.0,
+      "pred_decouple_ev": {
+        "111": 0.373,
+        "100": 0.373,
+        "211": 0.373
+      }
+    }
+  ]
+}

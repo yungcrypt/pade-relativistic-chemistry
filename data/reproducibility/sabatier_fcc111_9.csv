@@ -1,0 +1,10 @@
+group,metal,Z,period,d_shell,e_co_ev,e_oh_ev,source
+G9,Co,27,4,3d,-1.65,-0.75,RPBE FCC(111) (Norskov / Abild-Pedersen)
+G9,Rh,45,5,4d,-1.80,-0.45,RPBE FCC(111) (Norskov / Abild-Pedersen)
+G9,Ir,77,6,5d,-1.95,-0.10,RPBE FCC(111) (Norskov / Abild-Pedersen)
+G10,Ni,28,4,3d,-1.55,-0.50,RPBE FCC(111) (Norskov / Abild-Pedersen)
+G10,Pd,46,5,4d,-1.60,0.15,RPBE FCC(111) (Norskov / Abild-Pedersen)
+G10,Pt,78,6,5d,-1.65,0.45,RPBE FCC(111) (Norskov / Abild-Pedersen)
+G11,Cu,29,4,3d,-0.55,-0.25,RPBE FCC(111) (Norskov / Abild-Pedersen)
+G11,Ag,47,5,4d,-0.10,0.40,RPBE FCC(111) (Norskov / Abild-Pedersen)
+G11,Au,79,6,5d,-0.25,0.85,RPBE FCC(111) (Norskov / Abild-Pedersen)

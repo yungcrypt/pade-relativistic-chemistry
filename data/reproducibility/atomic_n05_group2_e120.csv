@@ -1,0 +1,7 @@
+element,Z,n,I1_ev,I2_ev,split,source
+Mg,12,3,7.64624,15.03527,sensitivity,NIST ASD
+Ca,20,4,6.11316,11.87172,train,NIST ASD
+Sr,38,5,5.69487,11.0301,train,NIST ASD
+Ba,56,6,5.2117,10.00383,train,NIST ASD
+Ra,88,7,5.27842,10.14715,train,NIST ASD
+E120,120,8,5.851,11.137,blind_oos,Borschevsky+13 PRA 88 012510

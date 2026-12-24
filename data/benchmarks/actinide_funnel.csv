@@ -1,0 +1,12 @@
+element,Z,ambient_allotropes,regime
+Ac,89,1,6d7s2 (no 5f)
+Th,90,2,Itinerant 6d / incipient 5f
+Pa,91,2,Itinerant 5f bonding
+U,92,3,Narrow 5f band; Peierls distortion
+Np,93,3,Narrow 5f band; low-symmetry
+Pu,94,6,Mott localization cliff; Tm minimum
+Am,95,3,Localized 5f6 core; +25% volume jump
+Cm,96,2,Localized 5f7 (rare-earth-like)
+Bk,97,2,Localized 5f8 (rare-earth-like)
+Cf,98,2,Localized 5f9 (rare-earth-like)
+Lr,103,,5f14 closed core

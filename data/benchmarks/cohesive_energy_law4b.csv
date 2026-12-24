@@ -1,0 +1,21 @@
+element,Z,period,group,s_g,split,e_coh_ev,benchmark_note
+Zn,30,4,12,1,train,1.35,Experimental
+Cd,48,5,12,1,train,1.16,Experimental
+Hg,80,6,12,1,train,0.67,Experimental
+Ga,31,4,13,1,train,2.81,Experimental
+In,49,5,13,1,train,2.52,Experimental
+Tl,81,6,13,1,train,1.88,Experimental
+Ge,32,4,14,1,train,3.85,Experimental
+Sn,50,5,14,1,train,3.14,Experimental
+Pb,82,6,14,1,train,2.03,Experimental
+As,33,4,15,1,train,2.96,Experimental
+Sb,51,5,15,1,train,2.75,Experimental
+Bi,83,6,15,1,train,2.18,Experimental
+Kr,36,4,18,-1,train,0.116,Experimental
+Xe,54,5,18,-1,train,0.160,Experimental
+Rn,86,6,18,-1,train,0.202,Experimental
+Cn,112,7,12,1,oos_p7,0.38,Relativistic DFT/CCSD(T)
+Nh,113,7,13,1,oos_p7,0.70,Relativistic DFT/CCSD(T)
+Fl,114,7,14,1,oos_p7,0.50,Relativistic DFT/CCSD(T)
+Mc,115,7,15,1,predict_p7,,Falsifiable prediction (0.77 eV)
+Og,118,7,18,-1,oos_p7,0.45,Relativistic DFT/CCSD(T)

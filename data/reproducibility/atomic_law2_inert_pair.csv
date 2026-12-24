@@ -1,0 +1,13 @@
+group,element,Z,period,e_pair_ev,f_shells,split,source
+G13,Ga,31,4,51.2409,0,train,NIST ASD (I2+I3)
+G13,In,49,5,46.9004,0,train,NIST ASD (I2+I3)
+G13,Tl,81,6,50.2783,1,train,NIST ASD (I2+I3)
+G13,Nh,113,7,55.9000,2,oos_p7,Relativistic CCSD(T)/MCDF
+G14,Ge,32,4,79.9372,0,train,NIST ASD (I3+I4)
+G14,Sn,50,5,71.2376,0,train,NIST ASD (I3+I4)
+G14,Pb,82,6,74.2573,1,train,NIST ASD (I3+I4)
+G14,Fl,114,7,81.9000,2,oos_p7,Relativistic CCSD(T)/MCDF
+G15,As,33,4,112.9200,0,train,NIST ASD (I4+I5)
+G15,Sb,51,5,99.8800,0,train,NIST ASD (I4+I5)
+G15,Bi,83,6,101.3200,1,train,NIST ASD (I4+I5)
+G15,Mc,115,7,109.5000,2,oos_p7,Relativistic CCSD(T)/MCDF

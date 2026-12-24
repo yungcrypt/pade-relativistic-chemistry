@@ -1,0 +1,29 @@
+{
+  "run_id": "15_v43_ea_boundary_20261223T201423Z",
+  "group17_halogens_m2_lock": {
+    "locked_Z0": 133.71,
+    "locked_x0": 0.976,
+    "ts_benchmark_ev": 1.719,
+    "ts_classical_pred_ev": 2.204,
+    "ts_classical_err_pct": 28.2,
+    "ts_locked_m2_pred_ev": 1.892,
+    "ts_locked_m2_err_pct": 10.0,
+    "so_residual_ev": -0.173,
+    "error_halved": true
+  },
+  "group11_coinage_boundary": {
+    "obs_Au_over_Cu": 1.868,
+    "max_quadratic_Au_over_Cu_ceiling": 1.584,
+    "breaks_single_channel_quadratic": true,
+    "Rg_minus_Au_ev": -0.399,
+    "confirms_6d5_2_7s_inversion": true
+  },
+  "group1_alkali_boundary": {
+    "Fr_vs_Cs_rebound_pct": 4.1,
+    "E119_vs_Fr_surge_pct": 37.5
+  },
+  "group18_noble_sign_flip": {
+    "Og_EA_ev": 0.076,
+    "positive_binding_confirmed": true
+  }
+}

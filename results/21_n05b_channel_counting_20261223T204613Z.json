@@ -1,0 +1,101 @@
+{
+  "run_id": "21_n05b_channel_counting_20261223T204613Z",
+  "Z0_m1": 189.1,
+  "Z0_m2": 133.71,
+  "summary": {
+    "classical_oos_rms_pct": 15.34,
+    "always_m1_oos_rms_pct": 5.47,
+    "always_m2_oos_rms_pct": 3.69,
+    "channel_rule_oos_rms_pct": 4.24,
+    "p6_core_m1_rms_pct": 4.89,
+    "p6_core_m2_rms_pct": 3.88,
+    "d10_core_m1_rms_pct": 6.0,
+    "d10_core_m2_rms_pct": 3.48
+  },
+  "series": [
+    {
+      "id": "G1_I1_E119",
+      "core_type": "p6_core",
+      "predicted_m": 1,
+      "target_ev": 4.783,
+      "classical_ev": 3.885,
+      "classical_err_pct": -18.78,
+      "m1_ev": 4.433,
+      "m1_err_pct": -7.32,
+      "m2_ev": 4.79,
+      "m2_err_pct": 0.14,
+      "rule_ev": 4.433,
+      "rule_err_pct": -7.32
+    },
+    {
+      "id": "G2_I1_E120",
+      "core_type": "p6_core",
+      "predicted_m": 1,
+      "target_ev": 5.851,
+      "classical_ev": 4.959,
+      "classical_err_pct": -15.25,
+      "m1_ev": 5.66,
+      "m1_err_pct": -3.26,
+      "m2_ev": 6.112,
+      "m2_err_pct": 4.46,
+      "rule_ev": 5.66,
+      "rule_err_pct": -3.26
+    },
+    {
+      "id": "G2_I2_E120",
+      "core_type": "p6_core",
+      "predicted_m": 1,
+      "target_ev": 11.137,
+      "classical_ev": 9.491,
+      "classical_err_pct": -14.78,
+      "m1_ev": 10.833,
+      "m1_err_pct": -2.73,
+      "m2_ev": 11.697,
+      "m2_err_pct": 5.03,
+      "rule_ev": 10.833,
+      "rule_err_pct": -2.73
+    },
+    {
+      "id": "G11_I1_Rg",
+      "core_type": "d10_core",
+      "predicted_m": 2,
+      "target_ev": 10.6,
+      "classical_ev": 9.427,
+      "classical_err_pct": -11.07,
+      "m1_ev": 10.399,
+      "m1_err_pct": -1.9,
+      "m2_ev": 11.012,
+      "m2_err_pct": 3.88,
+      "rule_ev": 11.012,
+      "rule_err_pct": 3.88
+    },
+    {
+      "id": "G12_I1_Cn",
+      "core_type": "d10_core",
+      "predicted_m": 2,
+      "target_ev": 11.97,
+      "classical_ev": 10.441,
+      "classical_err_pct": -12.77,
+      "m1_ev": 11.519,
+      "m1_err_pct": -3.76,
+      "m2_ev": 12.192,
+      "m2_err_pct": 1.85,
+      "rule_ev": 12.192,
+      "rule_err_pct": 1.85
+    },
+    {
+      "id": "G12_I2_Cn",
+      "core_type": "d10_core",
+      "predicted_m": 2,
+      "target_ev": 22.49,
+      "classical_ev": 18.448,
+      "classical_err_pct": -17.97,
+      "m1_ev": 20.353,
+      "m1_err_pct": -9.5,
+      "m2_ev": 21.541,
+      "m2_err_pct": -4.22,
+      "rule_ev": 21.541,
+      "rule_err_pct": -4.22
+    }
+  ]
+}
