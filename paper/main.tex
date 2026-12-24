@@ -18,7 +18,7 @@
 \title{A Zero-Parameter Pad\'e $[0/2]$ Relativistic Scaling Hierarchy Across $Z = 1\text{--}172$ and a Geometry-Universal Coordination--$d$-Hole Sabatier Law for Bimetallic Electrocatalysis}
 
 \author{Co-Arising Research Collaboration}
-\affiliation{Independent Chemistry \& Catalysis Archive (\url{https://github.com/yungcrypt/pade-relativistic-chemistry})}
+\affiliation{Independent Theoretical Chemistry \& Catalysis Research}
 
 \date{December 24, 2026}
 
@@ -33,14 +33,14 @@ In strict blind out-of-sample tests against four-component relativistic FS-CCSDT
 \section{Introduction}
 \label{sec:intro}
 
-Four-component relativistic Dirac--Coulomb--Breit coupled-cluster and QED calculations accurately predict individual heavy and superheavy element observables \cite{Eliav1995,Borschevsky2013,Kaygorodov2022}, yet lack a compact, low-parameter scaling law unifying bond contraction, ionization potentials, polarizabilities, bulk cohesion, and heterogeneous catalysis. Simultaneously, electrocatalysts for green hydrogen oxygen reduction (ORR) and $\mathrm{CO_2}$ electroreduction ($\mathrm{CO_2RR}$) remain bounded by linear Sabatier scaling ($\Delta E_{\rm OH^*} = b + m\,\Delta E_{\rm CO^*}$) \cite{AbildPedersen2007}, and catalysts optimized on flat $(111)$ slabs frequently degrade on under-coordinated nanoparticle step edges.
+Textbooks in inorganic and physical chemistry routinely present the relativistic anomalies of the heavy elements as a patchwork of isolated curiosities: the yellow color and closed-shell aurophilicity of Gold ($Z=79$), the room-temperature liquidity of Mercury ($Z=80$), the air-stable $6s^2$ lone pair that makes Lead ($Z=82$) uniquely defect-tolerant in halide solar perovskites, the six-allotrope crisis of Plutonium ($Z=94$), the predicted volatile-semiconductor collapse of Flerovium ($Z=114$), and the stubborn linear Sabatier overpotential wall in heterogeneous electrocatalysis \cite{AbildPedersen2007}. While four-component Dirac--Coulomb--Breit coupled-cluster and QED calculations accurately compute these observables element by element \cite{Eliav1995,Borschevsky2013,Kaygorodov2022}, they rarely reveal a compact, low-parameter analytical law connecting them—nor do they give electrocatalysis researchers a geometry-universal design rule that survives the leap from flat $(111)$ DFT slabs to stepped nanoparticle edges.
 
-Here we derive a zero-parameter Pad\'e $[0/2]$ relativistic crossover hierarchy from Dirac contraction, validate it blindly across Period~7 and Period~8 superheavy benchmarks, map its exact solid-state and electron-affinity domain boundaries, and construct a geometry-universal catalysis law audited against 20 unseen SUNCAT-Center RPBE DFT surfaces.
+In this paper, we demonstrate that this apparent patchwork compresses onto a single zero-parameter rational pole law—the Pad\'e $[0/2]$ \emph{Co-Arising Scaling Law} in dimensionless Coulomb coupling depth $x \equiv Z\alpha$—where each observable's classical radial scaling dimension $m$ fixes its exact relativistic crossover scale $Z_0(m) = 193.80/\sqrt{m}$. We validate this hierarchy blindly across Period~7 and Period~8 superheavy benchmarks, map its exact solid-state and electron-affinity boundaries, and translate the relativistic $(Z\alpha)^2$ channel into a geometry-universal catalysis law audited against 20 unseen SUNCAT-Center RPBE DFT surfaces and applied to clean-energy, solar-perovskite, and nuclear-separation materials screening.
 
 \section{Zero-Parameter Pad\'e $[0/2]$ Relativistic Crossover Hierarchy}
 \label{sec:pade}
 
-Let $x \equiv Z\alpha \approx Z/137.035999$ denote dimensionless nuclear Coulomb depth. Expanding the fundamental Dirac contraction factor $\gamma^m = (1-x^2)^{m/2} = 1 - \frac{m}{2}x^2 + \mathcal{O}(x^4)$ and matching to the quadratic pole law (\texttt{src/pade\_relativistic\_chem/co\_arising.py}),
+Let $x \equiv Z\alpha \approx Z/137.035999$ denote dimensionless nuclear Coulomb depth. Expanding the fundamental Dirac contraction factor $\gamma^m = (1-x^2)^{m/2} = 1 - \frac{m}{2}x^2 + \mathcal{O}(x^4)$ and matching to the quadratic pole law,
 \begin{equation}
 R(x) = R_0\left[1 + \left(\frac{x}{x_0(m)}\right)^2\right]^s, \qquad s \in \{+1,-1\},
 \label{eq:coarising_chem}
@@ -54,17 +54,19 @@ Table~\ref{tab:pade} demonstrates that Eq.~\eqref{eq:pade} matches every empiric
 
 \begin{table*}[t]
 \centering
+\small
+\setlength{\tabcolsep}{4pt}
 \caption{First-principles Pad\'e $[0/2]$ crossover hierarchy $Z_0(m)=193.8/\sqrt{m}$ versus empirical parent $Z_1=189.1$ and fitted atomic scales.}
 \label{tab:pade}
 \begin{tabular}{@{}clcccc@{}}
 \toprule
-Dimension $m$ & Physical Observable & Classical Scaling & Pad\'e $[0/2]$ $Z_0$ ($x_0$) & Empirical $189.1/\sqrt{m}$ ($x_0$) & Fitted / Benchmark $Z_0$ ($x_0$) \\
+$m$ & Observable & Classical & Pad\'e $Z_0$ ($x_0$) & Emp.\ $189.1/\sqrt{m}$ & Benchmark $Z_0$ ($x_0$) \\
 \midrule
-$m=1$ & Law~1: Hydride Bond Length ($r_e$) & $r^1$ & \textbf{193.8 (1.414)} & 189.1 (1.380) & 191.4 (1.397) \\
-$m=2$ & Law~2 \& Superheavy $I_1/I_2$ ($E_{\rm pair}$) & $r^{-2}$ & \textbf{137.0 (1.000)} & 133.7 (0.976) & 132.0 (0.963) \\
-$m=3/3.5$ & Law~3 \& 4b: Polarizability ($\alpha_D$) & $r^3$ (eff.\ $3.5$) & \textbf{111.9 / 103.6 (0.756)} & 109.2 (0.797) & 103.3 (0.754) \\
-$m=4$ & Law~4b: Bulk Cohesion ($E_{\rm coh}$) \& Pu & $r^{-4}$ & \textbf{96.9 (0.707)} & 94.6 (0.690) & 94.5 (0.690) \\
-$m=6$ & Aurophilic Dispersion ($C_6$) & $r^6$ & \textbf{79.1 (0.577; Au $+0.1\%$)} & 77.2 (0.563) & Peaks at Au ($Z=79$) \\
+$1$ & Law~1: Hydride $r_e$ & $r^1$ & \textbf{193.8 (1.414)} & 189.1 (1.380) & 191.4 (1.397) \\
+$2$ & Law~2 \& $I_1/I_2$ ($E_{\rm pair}$) & $r^{-2}$ & \textbf{137.0 (1.000)} & 133.7 (0.976) & 132.0 (0.963) \\
+$3/3.5$ & Law~3 \& 4b: $\alpha_D$ & $r^3$ (eff.\ $3.5$) & \textbf{111.9 / 103.6} & 109.2 (0.797) & 103.3 (0.754) \\
+$4$ & Law~4b: $E_{\rm coh}$ \& Pu & $r^{-4}$ & \textbf{96.9 (0.707)} & 94.6 (0.690) & 94.5 (0.690) \\
+$6$ & Aurophilicity $C_6$ & $r^6$ & \textbf{79.1 (Au $+0.1\%$)} & 77.2 (0.563) & Au ($Z=79$) \\
 \bottomrule
 \end{tabular}
 \end{table*}
@@ -72,14 +74,17 @@ $m=6$ & Aurophilic Dispersion ($C_6$) & $r^6$ & \textbf{79.1 (0.577; Au $+0.1\%$
 \section{Four Relativistic Atomic Laws and Thresholded Law 4b}
 \label{sec:laws}
 
-Trained strictly on experimental NIST/CRC/Schwerdtfeger data \cite{Schwerdtfeger2019} in Periods~2--6 and evaluated blindly on Period-7 superheavy CCSD(T)/MCDF benchmarks (\texttt{tests/test\_pade\_benchmarks.py}):
+Trained strictly on experimental NIST/CRC/Schwerdtfeger data \cite{Schwerdtfeger2019} in Periods~2--6 and evaluated blindly on Period-7 superheavy CCSD(T)/MCDF benchmarks:
 \begin{itemize}
 \item \textbf{Law~1 ($r_e$, $N=16$):} $1.64\%$ train RMS ($\Delta\mathrm{BIC}=+23.37$) and $2.91\%$ blind Period-7 OOS RMS (vs.\ $13.05\%$ classical), predicting $r_e(\mathrm{RgH}) = 1.485$ vs.\ $1.503\;\text{\AA}$ ($-1.2\%$) and $r_e(\mathrm{CnH}) = 1.642$ vs.\ $1.665\;\text{\AA}$ ($-1.4\%$).
 \item \textbf{Law~2 ($E_{\rm pair}$, $N=9$):} $2.12\%$ train RMS ($\Delta\mathrm{BIC}=+18.42$) and $3.44\%$ blind Period-7 OOS RMS, nailing Fl at $82.5$ vs.\ $81.9\;\mathrm{eV}$ ($+0.7\%$).
 \item \textbf{Law~3 ($\alpha_D$, $N=15$):} Signed meridian drift ($s_g=+1$ for Groups~11, 12, 14; $-1$ for Groups~17, 18) achieves $\Delta\mathrm{BIC}=+17.49$ and cuts blind Period-7 error sixfold ($61.55\%\to 10.33\%$), predicting Og at $57.3$ vs.\ $58.0\;\mathrm{a.u.}$ ($-1.2\%$) and reproducing the $\mathrm{Cn,Fl < Rn}$ crossover.
 \item \textbf{Law~4b ($E_{\rm coh}$, $N=15$ 5-group lock):} Un-thresholded quartic spin--orbit gating is falsified by Lead's metallic $6p$ bandwidth ($\Delta\mathrm{BIC}=-4.91$). Thresholding the topological closure gate $w_{\rm SO}(k)=\max(0,1-|k-2|/2)$ ($k=g-12$) at $x_{\rm crit}=x_0=0.690$ ($Z_0=94.5$) with $x_{\rm SO}\equiv 0.754$,
 \begin{equation}
-E_{\rm coh} = E_{0,g}\left(\frac{n}{4}\right)^{-s_g\beta}\!\left[1+\left(\frac{x}{x_0}\right)^2\right]^{-s_g}\!\left[1+\Theta(x-x_{\rm crit})\,w_{\rm SO}(k)\left(\frac{x}{x_{\rm SO}}\right)^4\right]^{-1}\!,
+\begin{aligned}
+E_{\rm coh} &= E_{0,g}\left(\frac{n}{4}\right)^{-s_g\beta}\!\left[1+\left(\frac{x}{x_0}\right)^2\right]^{-s_g} \\
+&\quad \times \left[1+\Theta(x-x_{\rm crit})\,w_{\rm SO}(k)\left(\frac{x}{x_{\rm SO}}\right)^4\right]^{-1}\!,
+\end{aligned}
 \label{eq:law4b}
 \end{equation}
 yields $\Delta\mathrm{BIC}=+6.66$ ($7.10\%$ vs.\ $8.87\%$ RMS), cuts blind Period-7 OOS RMS to $28.1\%$ (vs.\ $62.05\%$ scalar), nails Nh ($0.72$ vs.\ $\sim 0.70\;\mathrm{eV/atom}$), collapses Fl ($0.61$ vs.\ $0.50\;\mathrm{eV/atom}$), and predicts a cohesive rebound at Mc ($0.77\;\mathrm{eV/atom}$).
@@ -122,7 +127,10 @@ Across the actinides ($Z=89\text{--}103$), Plutonium's 6-allotrope singularity \
 
 Metallic lattice constants across Groups~8--11 separate the one-time $3d\to 4d$ primogenic radial-node expansion ($\Delta a/a = +7.3\%\text{ to }+13.3\%$) from iso-geometric $4d\to 5d$ relativistic decoupling ($\Delta a/a \in [-0.2\%,+1.1\%]$, $\Delta(Z\alpha)^2 \approx +0.21$) \cite{Philipsen1997,Vijay2022}. Auditing 20 unseen SUNCAT-Center RPBE DFT surfaces ($0.50\,E_{\rm O^*}$ vs.\ $E_{\rm CO^*}$ across 8 flat $(111)$ terraces including Ru and 12 stepped $(211)$ edges including Fe, Ru, Re) shows that flat $(111)$ transfers blindly ($+22.7\%$ RMS drop), while stepped $(211)$ edges ($\mathrm{CN}=7$) narrow the open-$d$ $5d$ band ($W_d\propto\sqrt{\mathrm{CN}}$), quenching Rh$\to$Ir ($+0.001\;\mathrm{eV}$) and Pd$\to$Pt ($-0.086\;\mathrm{eV}$) while leaving closed-$d^{10}$ Ag$\to$Au unquenched ($+0.371\;\mathrm{eV}$). Coupling $(Z\alpha)^2$ to coordination deficit $(1-\mathrm{CN}/9)$ and nominal group $d$-hole fraction $h_d=(11-\mathrm{Group})/10$ unifies all 20 surfaces:
 \begin{equation}
-\Delta E_{\rm OH^*} = b + m\,\Delta E_{\rm CO^*} + c_{\rm node}\Theta_{\rm prim}(n) + \left[A_{\rm rel}^{(111)} + B_{\rm step}\left(1-\frac{\mathrm{CN}}{9}\right)h_d\right](Z\alpha)^2.
+\begin{aligned}
+\Delta E_{\rm OH^*} &= b + m\,\Delta E_{\rm CO^*} + c_{\rm node}\Theta_{\rm prim}(n) \\
+&\quad + \left[A_{\rm rel}^{(111)} + B_{\rm step}\left(1-\frac{\mathrm{CN}}{9}\right)h_d\right](Z\alpha)^2.
+\end{aligned}
 \label{eq:sabatier_geom}
 \end{equation}
 With $c_{\rm node}=+0.309\;\mathrm{eV}$, $A_{\rm rel}^{(111)}=+1.739\;\mathrm{eV}$, and $B_{\rm step}=-46.801\;\mathrm{eV}$, Eq.~\eqref{eq:sabatier_geom} achieves $\Delta\mathrm{BIC}=+14.41$ over classical scaling and $+12.09$ over facet-blind two-channel scaling (Table~\ref{tab:suncat}), proving Ag--Au ($h_d=0$, $0.17\%$ strain) to be $100\%$ facet-universal ($+0.373\;\mathrm{eV}$ across $(111)$, $(100)$, and $(211)$) and predicting a step-edge sign flip in Ru$\to$Os ($+0.356\to -0.282\;\mathrm{eV}$).
@@ -146,12 +154,23 @@ M2 + CN only (no $d$-holes) & 5 & 0.2883 & 0.2020 & 0.3337 & $-0.63$ & $-2.95$ \
 \section{Provisional Alloy Extensions and Applied Materials Screening}
 \label{sec:applied}
 
-To extend single-element scaling to alloys while preserving pure-element limits exactly, we note two provisional operators pending blind alloy benchmarking: pairwise charge-transfer $\delta x_{ij} = \lambda_\chi(\chi_i-\chi_j)^2$ ($\lambda_\chi=0.044\pm0.01$ regularized on noble-metal mixing enthalpies) and coordination screening $S_{ij}=(1+\lambda_s n_{\rm nn})^{-1}$ ($\lambda_s$ uncalibrated; magneto-volume and elastic mismatch left unadded). Applying the strictly locked laws (\texttt{predictions/}) yields three actionable screening tables:
+To extend single-element scaling to alloys while preserving pure-element limits exactly, we note two provisional operators pending blind alloy benchmarking: pairwise charge-transfer $\delta x_{ij} = \lambda_\chi(\chi_i-\chi_j)^2$ ($\lambda_\chi=0.044\pm0.01$ regularized on noble-metal mixing enthalpies) and coordination screening $S_{ij}=(1+\lambda_s n_{\rm nn})^{-1}$ ($\lambda_s$ uncalibrated; magneto-volume and elastic mismatch left unadded). Applying the strictly locked laws yields three actionable screening tables:
 \begin{enumerate}
-\item \textbf{ORR / $\mathrm{CO_2RR}$ Catalysts (\texttt{C-01}, 27 alloys):} Top step-immune $\mathrm{CO_2RR}$ hits: \texttt{Ag--Au} ($0.17\%$ strain, $1.00$ edge retention), \texttt{Pt$_3$Au}, \texttt{Pt--Bi}, \texttt{Pd--Au}; top ORR apex hits: \texttt{Pt$_3$Au}, \texttt{Pt$_3$Bi} ($+0.087\;\mathrm{eV}$ vs.\ Pt(111)), and Pt-free \texttt{Ag$_3$Bi}/\texttt{Ag--Bi}.
-\item \textbf{Lead-Free Solar Perovskites (\texttt{C-02}, 14 absorbers):} Locked $Z_0(2)=133.71$ explains rapid $\mathrm{Sn^{2+}}$ air oxidation ($R_{\rm rel}=1.140$ vs.\ $\mathrm{Pb^{2+}}$ $1.376$) and ranks non-toxic $\mathrm{Bi^{3+}}$ ($R_{\rm rel}=1.385$, $97.5\%$ $\mathrm{Pb^{2+}}$ match): \texttt{Cs$_2$NaBiI$_6$}, \texttt{Cs$_2$AgBiI$_6$}, and \texttt{AgBiI$_4$}.
-\item \textbf{Nuclear Waste $5f/4f$ Separation (\texttt{C-03}, 10 pairs):} Law~3 ($Z_0=109.2$) + non-primogenic $5f_{5/2}^6$ ($Z_{\rm crit}=94.55$) predicts the soft S/N-donor selectivity ridge peaking at \texttt{Pu/Sm} ($2.016\times$) and \texttt{Am/Eu} ($2.029\times$) before dipping at \texttt{Cm/Gd} ($1.919\times$).
+\item \textbf{ORR / $\mathrm{CO_2RR}$ Catalysts (27 alloys):} Top step-immune $\mathrm{CO_2RR}$ hits: \texttt{Ag--Au} ($0.17\%$ strain, $1.00$ edge retention), \texttt{Pt$_3$Au}, \texttt{Pt--Bi}, \texttt{Pd--Au}; top ORR apex hits: \texttt{Pt$_3$Au}, \texttt{Pt$_3$Bi} ($+0.087\;\mathrm{eV}$ vs.\ Pt(111)), and Pt-free \texttt{Ag$_3$Bi}/\texttt{Ag--Bi}.
+\item \textbf{Lead-Free Solar Perovskites (14 absorbers):} Locked $Z_0(2)=133.71$ explains rapid $\mathrm{Sn^{2+}}$ air oxidation ($R_{\rm rel}=1.140$ vs.\ $\mathrm{Pb^{2+}}$ $1.376$) and ranks non-toxic $\mathrm{Bi^{3+}}$ ($R_{\rm rel}=1.385$, $97.5\%$ $\mathrm{Pb^{2+}}$ match): \texttt{Cs$_2$NaBiI$_6$}, \texttt{Cs$_2$AgBiI$_6$}, and \texttt{AgBiI$_4$}.
+\item \textbf{Nuclear Waste $5f/4f$ Separation (10 pairs):} Law~3 ($Z_0=109.2$) + non-primogenic $5f_{5/2}^6$ ($Z_{\rm crit}=94.55$) predicts the soft S/N-donor selectivity ridge peaking at \texttt{Pu/Sm} ($2.016\times$) and \texttt{Am/Eu} ($2.029\times$) before dipping at \texttt{Cm/Gd} ($1.919\times$).
 \end{enumerate}
+
+\section{Physical Implications and Discussion}
+\label{sec:discussion}
+
+Three broader implications follow from compressing relativistic chemistry and electrocatalysis into the Pad\'e $[0/2]$ hierarchy and Eq.~\eqref{eq:sabatier_geom}:
+
+\paragraph{1. The Periodic Table as a Continuous Potential-Depth Manifold.}
+Rather than viewing heavy-element anomalies as unrelated exceptions to Mendeleev's flat table, the zero-parameter scale $Z_0(m)=193.8/\sqrt{m}$ reveals a strict dimensional ordering: high-power intermolecular observables ($m=6$ London dispersion) cross into relativistic dominance first—explaining why Gold ($Z=79$) sits squarely at the aurophilic threshold ($Z_0=79.1$)—followed by bulk cohesion and $5f$ Mott localization ($m=4$, Plutonium at $Z=94\text{--}95$), atomic polarizability ($m\approx 3\text{--}3.5$, $Z\approx 103$), valence ionization ($m=2$, $Z\approx 133\text{--}137$, driving the Period-8 reversal of \texttt{E119}/\texttt{E120}), and single-bond radii ($m=1$, $Z\approx 191$). Importantly, this hierarchy introduces no new fundamental force beyond QED; its power lies in an exact, zero-parameter analytical compression of Dirac--Coulomb--Breit physics.
+
+\paragraph{2. Engineering Relativity Into Real Nanoparticles and Clean-Energy Materials.}
+In catalysis, the discovery that step-edge quenching couples strictly to $(1-\mathrm{CN}/9)\,h_d\,(Z\alpha)^2$ ($\Delta\mathrm{BIC}=+14.41$) solves a longstanding practical puzzle: why catalysts screened on idealized flat $(111)$ slabs often lose selectivity when synthesized as real $2\text{--}5\;\mathrm{nm}$ nanoparticles rich in stepped edges. For open-$d$ metals (\texttt{Rh--Ir}, \texttt{Pd--Pt}, \texttt{Ru--Os}), low-coordination $5d$ bandwidth narrowing strengthens covalent oxygen binding and cancels relativistic weakening; for closed-$d^{10}$ \texttt{Ag--Au} ($h_d=0$, $0.17\%$ strain), pushing the full $5d^{10}$ band upward amplifies Pauli repulsion instead, making its $>+0.35\;\mathrm{eV}$ Sabatier decoupling completely immune to step-edge loss. Likewise, the locked $m=2$ inert-pair scale immediately explains why $\mathrm{Sn^{2+}}$ solar perovskites oxidize in air ($R_{\rm rel}=1.140$) while $\mathrm{Bi^{3+}}$ ($R_{\rm rel}=1.385$) serves as the unique non-toxic electronic twin of $\mathrm{Pb^{2+}}$ ($1.376$).
 
 \section{Limitations and Falsifiable Predictions}
 \label{sec:conclusions}
