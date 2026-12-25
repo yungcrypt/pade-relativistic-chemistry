@@ -19,6 +19,6 @@ Uses locked **Law 3 Polarizability (`Z_0(3) = 109.18`)** + **Actinide Funnel / `
 | **`Cf/Dy`** | 98 / 66 | `f^9` | `1.806` | `1.365` | **`1.824`** | 1.013 | f^9 heavy actinide |
 
 ## Falsifiable Predictions for Spent-Fuel Separation
-1. **Maximum `5f/4f` soft-donor selectivity ridge peaks at `Pu/Sm` (`2.16×`) and `Am/Eu` (`2.18×`)**, driven by the `5f_{5/2}^6` closure crossing `Z_crit = 94.55`.
+1. **Maximum `5f/4f` soft-donor selectivity ridge peaks at `Pu/Sm` (`2.016×`) and `Am/Eu` (`2.029×`)**, driven by the `5f_{5/2}^6` closure crossing `Z_crit = 94.55`.
 2. **`Cm/Gd` (`f^7`) drops off the ridge** relative to `Am/Eu`, matching the well-known experimental difficulty of `Cm(III)/Am(III)` and `Cm(III)/Gd(III)` separation in SANEX/TALSPEAK workflows.
 3. **Ligand Design Rule:** Soft S/N-donor extractants (CyMe4-BTBP, dithiophosphinates) exploit the non-primogenic `5f` radial node + `(Z/94.55)²` expansion, whereas hard O-donors suppress this channel.

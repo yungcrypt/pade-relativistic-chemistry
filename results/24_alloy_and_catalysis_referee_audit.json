@@ -1,0 +1,176 @@
+{
+  "timestamp_utc": "2026-12-25T18:14:18.568513+00:00",
+  "part1_catalysis_cv_bootstrap": {
+    "N_surfaces": 20,
+    "N_metals": 12,
+    "cv_models": {
+      "M0_classical": {
+        "k": 2,
+        "in_sample_rms_ev": 0.3553,
+        "loso_cv_rms_ev": 0.3889,
+        "lomo_cv_rms_ev": 0.4097,
+        "bic": -35.4
+      },
+      "M1_flat_2ch": {
+        "k": 4,
+        "in_sample_rms_ev": 0.2886,
+        "loso_cv_rms_ev": 0.3571,
+        "lomo_cv_rms_ev": 0.399,
+        "bic": -37.72
+      },
+      "M2_CN_only": {
+        "k": 5,
+        "in_sample_rms_ev": 0.2883,
+        "loso_cv_rms_ev": 0.3769,
+        "lomo_cv_rms_ev": 0.4106,
+        "bic": -34.77
+      },
+      "M3_CN_x_hd": {
+        "k": 5,
+        "in_sample_rms_ev": 0.1979,
+        "loso_cv_rms_ev": 0.2586,
+        "lomo_cv_rms_ev": 0.2761,
+        "bic": -49.81
+      }
+    },
+    "M3_bootstrap_2000": {
+      "c_node_ci95": [
+        0.019,
+        0.626
+      ],
+      "A_rel_111_ci95": [
+        0.597,
+        3.108
+      ],
+      "B_step_ci95": [
+        -66.619,
+        7.126
+      ],
+      "frac_B_step_negative": 0.9665,
+      "frac_dBIC_positive": 0.9965
+    },
+    "M3_predictor_VIFs": {
+      "E_CO": 1.68,
+      "Theta_prim": 1.72,
+      "(Z*alpha)^2": 2.16,
+      "(1-CN/9)*h_d*(Z*alpha)^2": 2.03
+    }
+  },
+  "part2_binary_alloy_audit": {
+    "N_alloys": 10,
+    "models": {
+      "A0_ideal_zero": {
+        "k": 0,
+        "rms_kJmol": 7.13,
+        "bic": 39.28
+      },
+      "A1_charge_transfer_only": {
+        "k": 1,
+        "c_chi_kJmol": 8.66,
+        "rms_kJmol": 6.85,
+        "loso_rms_kJmol": 7.86,
+        "bic": 40.79,
+        "dBIC_vs_null": -1.51
+      },
+      "A2_charge_transfer_plus_elastic": {
+        "k": 2,
+        "c_chi_kJmol": 18.8,
+        "c_el_kJmol": 318.9,
+        "rms_kJmol": 6.5,
+        "loso_rms_kJmol": 8.07,
+        "bic": 42.05,
+        "dBIC_vs_null": -2.77,
+        "dBIC_vs_chi_only": -1.26
+      },
+      "A3_rel_charge_transfer_plus_elastic": {
+        "k": 2,
+        "rms_kJmol": 6.75,
+        "loso_rms_kJmol": 8.24,
+        "bic": 42.8,
+        "dBIC_vs_null": -3.52
+      }
+    },
+    "per_alloy": [
+      {
+        "alloy": "Cu-Au",
+        "dchi2": 0.41,
+        "strain_pct": 12.06,
+        "exp_dH_kJmol": -5.4,
+        "pred_chi_only": -3.55,
+        "pred_chi_plus_elastic": -3.06
+      },
+      {
+        "alloy": "Ag-Au",
+        "dchi2": 0.372,
+        "strain_pct": 0.21,
+        "exp_dH_kJmol": -4.6,
+        "pred_chi_only": -3.22,
+        "pred_chi_plus_elastic": -6.99
+      },
+      {
+        "alloy": "Cu-Ag",
+        "dchi2": 0.001,
+        "strain_pct": 12.27,
+        "exp_dH_kJmol": 5.2,
+        "pred_chi_only": -0.01,
+        "pred_chi_plus_elastic": 4.78
+      },
+      {
+        "alloy": "Pd-Au",
+        "dchi2": 0.116,
+        "strain_pct": 4.76,
+        "exp_dH_kJmol": -8.0,
+        "pred_chi_only": -1.0,
+        "pred_chi_plus_elastic": -1.45
+      },
+      {
+        "alloy": "Ag-Pd",
+        "dchi2": 0.073,
+        "strain_pct": 4.96,
+        "exp_dH_kJmol": -5.0,
+        "pred_chi_only": -0.63,
+        "pred_chi_plus_elastic": -0.58
+      },
+      {
+        "alloy": "Cu-Pd",
+        "dchi2": 0.09,
+        "strain_pct": 7.31,
+        "exp_dH_kJmol": -11.5,
+        "pred_chi_only": -0.78,
+        "pred_chi_plus_elastic": 0.01
+      },
+      {
+        "alloy": "Pt-Au",
+        "dchi2": 0.068,
+        "strain_pct": 3.89,
+        "exp_dH_kJmol": 5.5,
+        "pred_chi_only": -0.59,
+        "pred_chi_plus_elastic": -0.79
+      },
+      {
+        "alloy": "Pd-Pt",
+        "dchi2": 0.006,
+        "strain_pct": 0.87,
+        "exp_dH_kJmol": -2.5,
+        "pred_chi_only": -0.06,
+        "pred_chi_plus_elastic": -0.1
+      },
+      {
+        "alloy": "Cu-Pt",
+        "dchi2": 0.144,
+        "strain_pct": 8.18,
+        "exp_dH_kJmol": -10.8,
+        "pred_chi_only": -1.25,
+        "pred_chi_plus_elastic": -0.58
+      },
+      {
+        "alloy": "Ni-Au",
+        "dchi2": 0.397,
+        "strain_pct": 14.58,
+        "exp_dH_kJmol": 7.5,
+        "pred_chi_only": -3.44,
+        "pred_chi_plus_elastic": -0.68
+      }
+    ]
+  }
+}

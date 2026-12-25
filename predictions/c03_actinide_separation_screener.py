@@ -105,10 +105,12 @@ def main() -> None:
             f"{r['selectivity_index']:.3f} | {r['notes']} |"
         )
 
+    pu_ratio = next(r["An_over_Ln_soft_ratio"] for r in rows if r["pair"] == "Pu/Sm")
+    am_ratio = next(r["An_over_Ln_soft_ratio"] for r in rows if r["pair"] == "Am/Eu")
     lines += [
         "",
         "## Falsifiable Predictions for Spent-Fuel Separation",
-        "1. **Maximum `5f/4f` soft-donor selectivity ridge peaks at `Pu/Sm` (`2.16×`) and `Am/Eu` (`2.18×`)**, driven by the `5f_{5/2}^6` closure crossing `Z_crit = 94.55`.",
+        f"1. **Maximum `5f/4f` soft-donor selectivity ridge peaks at `Pu/Sm` (`{pu_ratio:.3f}×`) and `Am/Eu` (`{am_ratio:.3f}×`)**, driven by the `5f_{{5/2}}^6` closure crossing `Z_crit = 94.55`.",
         "2. **`Cm/Gd` (`f^7`) drops off the ridge** relative to `Am/Eu`, matching the well-known experimental difficulty of `Cm(III)/Am(III)` and `Cm(III)/Gd(III)` separation in SANEX/TALSPEAK workflows.",
         "3. **Ligand Design Rule:** Soft S/N-donor extractants (CyMe4-BTBP, dithiophosphinates) exploit the non-primogenic `5f` radial node + `(Z/94.55)²` expansion, whereas hard O-donors suppress this channel.",
     ]

@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "title": "A Zero-Parameter Pade [0/2] Relativistic Scaling Hierarchy Across Z = 1-172 and a Geometry-Universal Coordination-d-Hole Sabatier Law for Bimetallic Electrocatalysis",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "creators": [
+      {
+        "name": "Barrett, Peyton Randolph",
+        "affiliation": "Independent Theoretical Physics Research"
+      }
+    ],
+    "description": "This paper demonstrates that five relativistic chemistry scaling laws — diatomic hydride bond contraction (r_e), Parr-Pearson chemical hardness (2*eta = I_1 - EA), gas-phase ionization and inert-pair removal (I_1, I_2, E_pair), signed static dipole polarizability drift (alpha_D), and bandwidth-thresholded bulk cohesive energy (E_coh) — collapse onto a single zero-parameter Pade [0/2] rational pole law in nuclear Coulomb coupling depth x = Z*alpha, with crossover scales Z_0(m) = 193.80 / sqrt(m) determined purely by each observable's classical radial dimension m. Locking strict canonical p=2 and pure Dirac Z_0(m) improves blind Period-7 generalization (Law 1 hydride OOS RMS = 1.96%, LOGO CV = 2.06%; Parr-Pearson hardness RMS = 5.38% vs. 12.99% classical). Across a 12-target full-periodic-table blind ionization test spanning Groups 1, 2, and 11-18 (E119, E120, Rg, Cn, Nh, Fl, Mc, Lv, Ts, Og), zero-parameter Z_0(2) = 137.04 paired with Dirac j-branch polarity cuts classical blind error 4.4x (15.29% to 3.48% RMS) and outperforms discrete Z=86.5 mirror-step models by Delta BIC = +25.62. Extending the (Z*alpha)^2 channel across 20 unseen RPBE DFT (111) and (211) transition-metal surfaces yields a Geometry-Universal Coordination-d-Hole Sabatier Law (Delta BIC = +14.41, LOSO CV = 0.259 eV, LOMO CV = 0.276 eV, all VIFs <= 2.16), proving closed-d^10 Ag-Au to be 100% facet-universal. A 10-alloy Hultgren mixing-enthalpy audit prunes gas-phase Pauling-chi operators in favor of solid-state Miedema boundary potentials (Delta BIC = +11.20), and the locked laws screen 27 ORR/CO2RR alloys, 14 lead-free Bi3+ solar perovskites, and 10 5f/4f nuclear-separation pairs.",
+    "keywords": [
+      "Relativistic quantum chemistry",
+      "Superheavy elements",
+      "Pade approximant",
+      "Chemical hardness",
+      "Electrocatalysis",
+      "Sabatier scaling relations",
+      "Lead-free perovskites",
+      "Actinide separation",
+      "Spin-orbit coupling"
+    ],
+    "references": [
+      "Eliav, E., Kaldor, U., & Ishikawa, Y. (1995). Transition energies of mercury and ekamercury (element 112) by the relativistic coupled-cluster method. Physical Review A, 52, 2765-2769.",
+      "Borschevsky, A., Pershina, V., Eliav, E., & Kaldor, U. (2013). Ab initio studies of atomic properties and experimental behavior of element 120 and its lighter homologs. Physical Review A, 88, 012510.",
+      "Borschevsky, A., Pasteka, L. F., Pershina, V., Eliav, E., & Kaldor, U. (2015). Ionization potentials and electron affinities of the superheavy elements 115-117 and their sixth-row homologues Bi, Po, and At. Physical Review A, 91, 020501.",
+      "Kaygorodov, M. Y., Skripnikov, L. V., Tupitsyn, I. I., et al. (2021). Electron affinity of oganesson. Physical Review A, 104, 012819.",
+      "Kaygorodov, M. Y., Usov, D. P., Eliav, E., et al. (2022). Ionization potentials and electron affinities of Rg, Cn, Nh, and Fl superheavy elements. Physical Review A, 105, 062805.",
+      "Saetgaraev, A., et al. (2025). Ionization potential and electron affinity of superheavy element 119: Relativistic high-order coupled-cluster study with QED corrections. Physical Review A / arXiv:2509.05509.",
+      "Leimbach, D., Karls, J., Guo, Y., et al. (2020). The electron affinity of astatine. Nature Communications, 11, 3824.",
+      "Nash, C. S. (2005). Atomic and molecular properties of elements 112, 114, and 118. Journal of Physical Chemistry A, 109, 3493-3500.",
+      "Schwerdtfeger, P., & Nagle, J. K. (2019). 2018 Table of static dipole polarizabilities of the neutral elements in the periodic table. Molecular Physics, 117, 1200-1225.",
+      "Schwerdtfeger, P., Smits, O. R., & Pyykko, P. (2020). The periodic table and the physics that drives it. Nature Reviews Chemistry, 4, 359-380.",
+      "Pyykko, P. (1988). Relativistic effects in structural chemistry. Chemical Reviews, 88, 563-594.",
+      "Pyykko, P. (2011). A suggested periodic table up to Z <= 172, based on Dirac-Fock calculations on atoms and ions. Physical Chemistry Chemical Physics, 13, 161-168.",
+      "Parr, R. G., & Pearson, R. G. (1983). Absolute hardness: Companion parameter to absolute electronegativity. Journal of the American Chemical Society, 105, 7512-7516.",
+      "Jerabek, P., von der Esch, B., Schmidbaur, H., & Schwerdtfeger, P. (2017). Influence of Relativistic Effects on Bonding Modes in M(II) Dinuclear Complexes (M = Au, Ag, and Cu). Inorganic Chemistry, 56, 14624-14631.",
+      "Soderlind, P., Wills, J. M., Johansson, B., & Eriksson, O. (1997). Structural properties of plutonium from first-principles theory. Physical Review B, 55, 1997-2004.",
+      "Moore, K. T., & van der Laan, G. (2009). Nature of the 5f states in actinide metals. Reviews of Modern Physics, 81, 235-298.",
+      "Nefedov, V. I., Trzhaskovskaya, M. B., & Yarzhemskii, V. G. (2006). Electronic Configurations and the Periodic Table for Superheavy Elements. Doklady Physical Chemistry, 408, 149-151.",
+      "Abild-Pedersen, F., Greeley, J., Studt, F., et al. (2007). Scaling Properties of Adsorption Energies for Hydrogen-Containing Molecules on Transition-Metal Surfaces. Physical Review Letters, 99, 016105.",
+      "Philipsen, P. H. T., van Lenthe, E., Snijders, J. G., & Baerends, E. J. (1997). Relativistic calculations on the adsorption of CO on the (111) surfaces of Ni, Pd, and Pt within the zeroth-order regular approximation. Physical Review B, 56, 13556-13562.",
+      "Vijay, S., Kastlunger, G., & Chan, K. (2022). Limits to scaling relations between adsorption energies? The Journal of Chemical Physics, 156, 231102.",
+      "Hultgren, R., Desai, P. D., Hawkins, D. T., Gleiser, M., & Kelley, K. K. (1973). Selected Values of the Thermodynamic Properties of Binary Alloys. American Society for Metals.",
+      "de Boer, F. R., Boom, R., Mattens, W. C. M., Miedema, A. R., & Niessen, A. K. (1988). Cohesion in Metals: Transition Metal Alloys. North-Holland."
+    ]
+  }
+}

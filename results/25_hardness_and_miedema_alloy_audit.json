@@ -1,0 +1,139 @@
+{
+  "timestamp_utc": "2026-12-25T18:27:51.425531+00:00",
+  "part1_parr_pearson_hardness_m1": {
+    "Z0_m1_dirac": 193.798,
+    "Z0_m2_dirac": 137.036,
+    "hardness_3target_rms_pct": {
+      "classical": 12.99,
+      "pade_m1_zero_param": 5.38
+    },
+    "targets": [
+      {
+        "id": "Au_from_CuAg",
+        "target": "Au",
+        "Z": 79,
+        "s_g": 1,
+        "obs_2eta_ev": 6.9169,
+        "obs_ea_ev": 2.3086,
+        "eta_cl_err_pct": -11.83,
+        "eta_m1_ev": 6.5274,
+        "eta_m1_err_pct": -5.63,
+        "ea_cl_err_pct": -40.94,
+        "ea_1pole_m2_err_pct": -33.37,
+        "ea_2pole_ev": 1.8844,
+        "ea_2pole_err_pct": -18.37
+      },
+      {
+        "id": "E119_from_K_Fr",
+        "target": "E119",
+        "Z": 119,
+        "s_g": 1,
+        "obs_2eta_ev": 4.108,
+        "obs_ea_ev": 0.675,
+        "eta_cl_err_pct": -17.03,
+        "eta_m1_ev": 3.8709,
+        "eta_m1_err_pct": -5.77,
+        "ea_cl_err_pct": -29.39,
+        "ea_1pole_m2_err_pct": -13.46,
+        "ea_2pole_ev": 0.8907,
+        "ea_2pole_err_pct": 31.96
+      },
+      {
+        "id": "Ts_from_Cl_At",
+        "target": "Ts",
+        "Z": 117,
+        "s_g": -1,
+        "obs_2eta_ev": 5.915,
+        "obs_ea_ev": 1.719,
+        "eta_cl_err_pct": 8.71,
+        "eta_m1_ev": 5.6385,
+        "eta_m1_err_pct": -4.67,
+        "ea_cl_err_pct": 38.35,
+        "ea_1pole_m2_err_pct": 11.84,
+        "ea_2pole_ev": 1.4882,
+        "ea_2pole_err_pct": -13.43
+      },
+      {
+        "id": "Rg_from_Cu_Au",
+        "target": "Rg",
+        "Z": 111,
+        "s_g": 1,
+        "obs_2eta_ev": 8.69,
+        "obs_ea_ev": 1.91,
+        "eta_cl_err_pct": -20.64,
+        "eta_m1_ev": 7.581,
+        "eta_m1_err_pct": -12.76,
+        "ea_cl_err_pct": 36.86,
+        "ea_1pole_m2_err_pct": 59.18,
+        "ea_2pole_ev": 3.3831,
+        "ea_2pole_err_pct": 77.12
+      }
+    ]
+  },
+  "part2_miedema_conjugate_alloys": {
+    "N_alloys": 10,
+    "models": {
+      "A0_ideal_zero": {
+        "k": 0,
+        "rms_kJmol": 7.13,
+        "bic": 39.28,
+        "dBIC_vs_0": 0.0
+      },
+      "A1_pauling_chi_only": {
+        "k": 1,
+        "rms_kJmol": 6.85,
+        "loso_kJmol": 7.86,
+        "bic": 40.79,
+        "dBIC_vs_0": -1.51,
+        "coeffs": [
+          8.66
+        ]
+      },
+      "A3_pauling_chi_hdRel_strain": {
+        "k": 3,
+        "rms_kJmol": 5.9,
+        "loso_kJmol": 8.75,
+        "bic": 42.4,
+        "dBIC_vs_0": -3.12,
+        "coeffs": [
+          15.09,
+          -289.12,
+          404.3
+        ]
+      },
+      "B1_metallic_phi_only": {
+        "k": 1,
+        "rms_kJmol": 4.82,
+        "loso_kJmol": 5.07,
+        "bic": 33.77,
+        "dBIC_vs_0": 5.51,
+        "coeffs": [
+          7.24
+        ]
+      },
+      "B5_metallic_phi_hdRel_strain": {
+        "k": 3,
+        "rms_kJmol": 4.28,
+        "loso_kJmol": 6.29,
+        "bic": 35.99,
+        "dBIC_vs_0": 3.29,
+        "coeffs": [
+          9.47,
+          115.02,
+          195.29
+        ]
+      },
+      "B3_miedema_phi_nws_conjugate": {
+        "k": 2,
+        "rms_kJmol": 3.23,
+        "loso_kJmol": 3.41,
+        "bic": 28.08,
+        "dBIC_vs_0": 11.2,
+        "coeffs": [
+          19.66,
+          191.96
+        ]
+      }
+    }
+  }
+}
